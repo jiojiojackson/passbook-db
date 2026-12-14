@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@simplewebauthn/browser": "^14.0.0",
-    "@simplewebauthn/server": "^14.1.0",
+    "@simplewebauthn/server": "^14.2.0",
     "bcryptjs": "^3.0.3",
     "jsonwebtoken": "^9.0.3",
     "ms": "^2.1.3",
